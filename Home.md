@@ -11,3 +11,5 @@
 [브랜치 따기](https://github.com/kimsha1228/FinalProject/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EB%94%B0%EA%B8%B0)
 
 [브랜치 병합](https://github.com/kimsha1228/FinalProject/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EB%B3%91%ED%95%A9(%EC%B6%A9%EB%8F%8C%ED%8F%AC%ED%95%A8%3F))
+
+[브랜치 삭제](https://github.com/kimsha1228/FinalProject/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%82%AD%EC%A0%9C)
