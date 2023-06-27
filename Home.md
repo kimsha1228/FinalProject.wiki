@@ -1,4 +1,4 @@
-Welcome to the FinalProject wiki!
+공유했으면 좋겠다 싶은게 있다면 자유롭게 적읍시다
 
 ![20230627_112955](https://github.com/kimsha1228/FinalProject/assets/17959854/0743b8b1-e1cc-4444-aa35-85319040feff)
 
