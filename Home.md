@@ -7,5 +7,7 @@ Welcome to the FinalProject wiki!
 3. HEAD: 현재 내 이클립스로 작업중인 위치 
 
 [클론하는법](https://github.com/kimsha1228/FinalProject/wiki/%ED%81%B4%EB%A1%A0%ED%95%98%EB%8A%94%EB%B2%95)
+
 [브랜치 따기](https://github.com/kimsha1228/FinalProject/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EB%94%B0%EA%B8%B0)
+
 [브랜치 병합](https://github.com/kimsha1228/FinalProject/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EB%B3%91%ED%95%A9(%EC%B6%A9%EB%8F%8C%ED%8F%AC%ED%95%A8%3F))
