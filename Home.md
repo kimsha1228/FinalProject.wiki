@@ -1,4 +1,5 @@
 Welcome to the FinalProject wiki!
+
 ![20230627_112955](https://github.com/kimsha1228/FinalProject/assets/17959854/0743b8b1-e1cc-4444-aa35-85319040feff)
 
 1. master: 현재 로컬에 있는 master브랜치
