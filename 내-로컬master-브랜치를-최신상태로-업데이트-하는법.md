@@ -14,7 +14,7 @@
 ![20230630_232028](https://github.com/kimsha1228/FinalProject/assets/17959854/cc258fe6-0851-49a4-a320-356fcb1bd9d6)
 
 
-로컬master 브랜치 우클릭 -> rebase
+로컬master 브랜치 우클릭 -> rebase<br>
 ![20230630_232328](https://github.com/kimsha1228/FinalProject/assets/17959854/b66ff9e8-e090-4006-9f5f-06d4068a487a)
 
 원격저장소인 origin/master를 선택하고 rebase 클릭
