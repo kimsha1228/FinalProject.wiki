@@ -1,0 +1,45 @@
+이 테이블에 RT1~RT5를 유동적으로 삽입하고 싶다
+
+!https://github.com/kimsha1228/FinalProject/assets/17959854/0b199291-adea-4f4d-a55b-20f91737324f!
+
+원하는 결과는 이렇다:
+
+!https://github.com/kimsha1228/FinalProject/assets/17959854/2c07cb1a-c20f-49bb-9e82-7654d3682031!
+
+이렇게 하려면 MyBatis에서 foreach를 써야한다..
+
+최종코드는 이렇다
+
+<pre><code><insert id="ROUTE_INSERT" parameterType="balgil.com.trip.route.model.RouteVO">
+INSERT INTO "ROUTE" ("ID", "ROUTE_NAME", "CONTENT", "IMG", "SUMMARY", "SELLER_ID", "DEST_ID"
+    <foreach item="rt" index="index" open=", " separator=", " close="" collection="rts">
+         "RT${index + 1}"
+    </foreach>
+)
+VALUES (SEQ_ROUTE.nextval, #{route_name}, #{content}, #{img}, #{summary}, #{seller_id}, #{dest_id}
+    <foreach item="rt" index="index" open=", " separator=", " close="" collection="rts">
+        #{rt}
+    </foreach>
+)
+</insert></code></pre>
+<br><br>
+주목할 부분은 이쪽
+
+log.info에서 rts=[18, 12]라 치면 int[]로 넘어오는걸 "RT1", "RT2" 이런식으로 변환해준다
+<pre><code>    
+<foreach item="rt" index="index" open=", " separator=", " close="" collection="rts">
+         "RT${index + 1}"</foreach>
+</code></pre>
+
+
+밑 코드에선 18, 12 이런식으로 찍힌다
+<pre><code>    
+<foreach item="rt" index="index" open=", " separator=", " close="" collection="rts">
+        #{rt}</foreach>
+</code></pre>
+
+즉 실제 쿼리는 밑과같이 쓰인다는것
+ 
+<pre><code>INSERT INTO "ROUTE" ("ID", "ROUTE_NAME", "CONTENT", "IMG", "SUMMARY", "SELLER_ID", "DEST_ID", "RT1", "RT2")
+VALUES (SEQ_ROUTE.nextval, 'Jeju Tour', 'Explore the best of Jeju with this guided city tour.', 'jeju_tour.jpg', 'Discover the vibrant island of Jeju.', 'seller01', 2, 2, 3);</code></pre>
+
