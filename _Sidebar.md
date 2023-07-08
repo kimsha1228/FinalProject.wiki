@@ -17,5 +17,6 @@
     <li><a href="https://github.com/kimsha1228/FinalProject/wiki/%ED%85%8C%EC%9D%B4%EB%B8%94%EC%9D%B4%EB%82%98-%EC%BB%AC%EB%9F%BC%EB%AA%85%EC%9D%B4-%EC%98%88%EC%95%BD%EC%96%B4%EC%9D%BC%EA%B2%BD%EC%9A%B0">컬럼명이 예약어</a></li>
  <li><a href="https://github.com/kimsha1228/FinalProject/wiki/MyBatis-%EC%97%90%EC%84%9C-foreach-%ED%99%9C%EC%9A%A9">Mybatis foreach</a></li>
  <li><a href="https://github.com/kimsha1228/FinalProject/wiki/mybatis%EC%97%90%EC%84%9C-List-%ED%95%98%EC%9C%84VO--%EC%97%90-%EB%A7%A4%ED%95%91%ED%95%98%EA%B8%B0">mybatis에서 List<하위VO> 에 매핑하기</a></li>
+ <li><a href="https://github.com/kimsha1228/FinalProject/wiki/properties%ED%8C%8C%EC%9D%BC%EC%9D%98-%EB%82%B4%EC%9A%A9%EC%9D%84-jsp%EC%97%90-%EA%B0%80%EC%A0%B8%EB%8B%A4-%EC%93%B0%EA%B8%B0">properties파일의 내용을 jsp에 가져다 쓰기</a></li>
  </ul>
 </details>
